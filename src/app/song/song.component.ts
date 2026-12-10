@@ -3,6 +3,7 @@ import { UserService } from '../user.service';
 import { ActivatedRoute } from '@angular/router';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { CardsService } from '../cards.service';
+import { environment } from '../../environments/environment';
 
 @Component({
   selector: 'app-song',
@@ -133,7 +134,7 @@ export class SongComponent implements OnInit {
     const 
     headers = new HttpHeaders({
     'content-type': 'application/json',
-    'X-RapidAPI-Key': 'e1c24ca7f0mshe2dc52971ce201ap1ccd39jsnde62d2a67291',
+    'X-RapidAPI-Key': environment.rapidApiKey,
     'X-RapidAPI-Host': 'microsoft-translator-text.p.rapidapi.com'
     })
 
